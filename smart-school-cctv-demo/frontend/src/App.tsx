@@ -211,7 +211,7 @@ export default function App() {
         <div className="tb-brand">
           <button className="tb-burger" aria-label={navOpen ? "Hide the menu" : "Show the menu"} aria-expanded={navOpen} aria-controls="main-nav" title={navOpen ? "Hide the menu" : "Show the menu"}
             onClick={() => setNavOpen((v) => !v)}><Icon name="menu" size={22} /></button>
-          <span className="tb-logo"><Icon name="video" size={22} /></span><span className="tb-name">Smart CCTV</span><span className="tb-sub">Smart School Security System</span><span className="tb-demo">Pilot</span>
+          <span className="tb-logo"><Icon name="video" size={22} /></span><span className="tb-name">Smart CCTV</span><span className="tb-sub">Smart School Security System v2</span><span className="tb-demo">Pilot</span>
           <button className={`tb-livechip ${onLive ? "on" : ""}`} aria-current={onLive ? "page" : undefined} onClick={() => setPage("live")}><Icon name="monitor" size={17} />Live View</button>
         </div>
         <div className={`tb-right ${voiceOpen ? "voice-open" : "voice-closed"}`} ref={tbRef}>
