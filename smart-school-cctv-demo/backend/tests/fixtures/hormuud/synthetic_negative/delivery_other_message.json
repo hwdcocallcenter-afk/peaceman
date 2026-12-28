@@ -1,0 +1,11 @@
+{
+  "ResponseCode": "sample string 1",
+  "ResponseMessage": "sample string 2",
+  "Data": {
+    "MessageID": "00000000-0000-0000-0000-00000000FFFF",
+    "SMSCID": "x",
+    "Org": "x",
+    "Dest": "x",
+    "Status": "X"
+  }
+}

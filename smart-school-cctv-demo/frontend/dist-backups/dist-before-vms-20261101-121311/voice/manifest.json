@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "voice": "male Somali. Installed 2026-10-30: Microsoft 'Muuse' synthetic voice (so-SO-MuuseNeural, generated with edge-tts); replace with the school's own recordings at any time (see README.txt)",
+  "types": [
+    "cross_branch",
+    "rule_match"
+  ],
+  "cameras": [
+    "CAM-01",
+    "CAM-02",
+    "CAM-03",
+    "CAM-04",
+    "CAM-05",
+    "CAM-06",
+    "CAM-07",
+    "CAM-08",
+    "CAM-09"
+  ],
+  "lookup": "alert-so-<CAMERA>.mp3, then alert-so.mp3",
+  "expected": [
+    "alert-so-CAM-01.mp3",
+    "alert-so-CAM-02.mp3",
+    "alert-so-CAM-03.mp3",
+    "alert-so-CAM-04.mp3",
+    "alert-so-CAM-05.mp3",
+    "alert-so-CAM-06.mp3",
+    "alert-so-CAM-07.mp3",
+    "alert-so-CAM-08.mp3",
+    "alert-so-CAM-09.mp3",
+    "alert-so.mp3"
+  ],
+  "present": [
+    "alert-so-CAM-01.mp3",
+    "alert-so-CAM-02.mp3",
+    "alert-so-CAM-03.mp3",
+    "alert-so-CAM-04.mp3",
+    "alert-so-CAM-05.mp3",
+    "alert-so-CAM-06.mp3",
+    "alert-so-CAM-07.mp3",
+    "alert-so-CAM-08.mp3",
+    "alert-so-CAM-09.mp3",
+    "alert-so.mp3"
+  ],
+  "missing": []
+}

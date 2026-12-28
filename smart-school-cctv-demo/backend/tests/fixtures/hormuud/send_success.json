@@ -1,0 +1,29 @@
+{
+  "ResponseCode": "200",
+  "ResponseMessage": "Success",
+  "Data": {
+    "MessageID": "00000000-0000-0000-0000-000000000001",
+    "Description": "The message is successfully sent",
+    "DeliveryCallBack": "https://smsapi.hormuud.com/api/Delivery/GetDelivery?MessageId=00000000-0000-0000-0000-000000000001",
+    "Details": {
+      "TextLength": 1,
+      "TotalCharacters": 2,
+      "TotalSMS": 3,
+      "IsGMS7Bit": true,
+      "ContainsUnicode": true,
+      "IsMultipart": true,
+      "ExtensionSet": [
+        "A",
+        "A"
+      ],
+      "UnicodeSet": [
+        "A",
+        "A"
+      ],
+      "MessageParts": [
+        "sample string 1",
+        "sample string 2"
+      ]
+    }
+  }
+}
